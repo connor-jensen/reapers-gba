@@ -25,7 +25,7 @@ button:hover { border-color: #777; } button:focus-visible, canvas:focus-visible 
 .loaded #track, .failed #track { visibility: hidden; }
 p, footer { color: var(--dim); font-size: 13px; }
 nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; visibility: hidden; } .on nav { visibility: visible; }
-footer { text-align: center; max-width: 90ch; } a { color: inherit; }
+footer { text-align: center; }
 @media (max-height: 500px) { body { justify-content: flex-start; } #stage { width: min(100%, calc((100dvh - 32px) * 1.5)); } h1 { font-size: 40px; } #cover { gap: 8px; } }      /* a phone on its side: the picture fills it, the rest is below */
 </style>
 </head>
@@ -47,8 +47,7 @@ footer { text-align: center; max-width: 90ch; } a { color: inherit; }
   <button data-key="SELECT">Title</button>
   <button id="full">Full screen</button>
 </nav>
-<footer>Song &ldquo;Reapers&rdquo; by Muse. Chiptune arrangement read from TomboFry&rsquo;s cover. Guitar tab Rory H, bass tab Andrew P. An unofficial fan demo, not for sale.<br>
-Emulated in your browser by <a href="https://mgba.io">mGBA</a> (<a href="https://github.com/mgba-emu/mgba">source</a>, <a href="https://www.mozilla.org/MPL/2.0/">MPL 2.0</a>).</footer>
+<footer>&ldquo;Reapers&rdquo; by Muse</footer>
 <script src="core.js"></script>
 <script src="player.js"></script>
 </body>
